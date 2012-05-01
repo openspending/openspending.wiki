@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Aggregation is the process of summing over several entries to get a total. For example all spending by Entity X with Entity Y in a given year (or over all time).
 
@@ -37,7 +37,7 @@ Will generate a result:
 ||  - || a1 || b2 || __SUM__  || 1
 |}
 
-# API
+## API
 
 The aggregator is accessible both internally as an API and externally via HTTP. 
 
@@ -53,20 +53,20 @@ The aggregator is accessible both internally as an API and externally via HTTP.
 *** Inspect the wdmmg.lib.aggregator.Results class for more details. 
 ** If your aggregation is relatively predictable (e.g. dimensions do not change but filter criteria do), consider using pre-aggregation by calling compute_aggregations(dataset, dimensions) before run-time (e.g. in the loader) or by passing ad_hoc=False into the aggregate() function (which will lazily generate pre-aggregations and thus be heavily delayed on the first call - use with care!). If a pre-aggreagtion is available for the given set of axes, it will be used irrespectively of whether the ad_hoc flag was set or not. 
 
-# Pre-Aggregation
+## Pre-Aggregation
 
 Doing aggregations 'on-the-fly' on a large subset of a dataset (e.g. 200000 rows) can be very slow. Thus some form of caching or pre-aggregation is required.
 
 It is also useful to 'reify' aggregations (i.e. create domain objects for those aggregations that have an identifier) so that they can be referred to in the system -- for example for commenting, searching etc. Again this requires pre-aggregation.
 
-## Implementation
+### Implementation
 
 * The result of specific calls to the aggregate() function are cached using the normal beaker cache mechanism. 
 * The result of an aggregation over a given set of pre-defined dimensions is re-introduced into the entries table as synthetic entries. These pre-aggregated entries are less specific than the source entries and marked as aggregations (field is_aggregate = True).
 ** Example: A dataset contains the field "cofog1.name" on all its 2000 entries. These contain the [[COFOG]] classifications of each entry, i.e. a string between "0" and "9". Pre-aggregation over this axis yields ten new entries, each marked as an aggregate and their amounts the sum of all entries with the indicated "cofog1.name" value. 
 ** Note: On pre-aggregation, fields that are common to all entries in the source set are retained. If, in the above example, all entries marked "cofog1.name" have the same "from.name", then this field will still be set in the resulting synthetic entry. If, on the other hand, these entries have differing values for "to.name", that field will be dropped.
 
-## Why we don't do full pre-aggregation
+### Why we don't do full pre-aggregation
 
 The ideal case for pre-aggregation would be the complete generation of synthetic entries for any combination of axes to break down by. Each dataset has a certain number of keys per entry (normally 10-20), and this would mean computing the set of all sorted combinations of these keys. 
 
