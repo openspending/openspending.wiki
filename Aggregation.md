@@ -1,5 +1,3 @@
-## Introduction
-
 Aggregation is the process of summing over several entries to get a total. For example all spending by Entity X with Entity Y in a given year (or over all time).
 
 An aggregation is defined by two attributes:
