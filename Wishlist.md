@@ -1,6 +1,6 @@
 ### Views and Visualizations
 
-* (Miro) choose for every drill-down level of the visualization a default chart type (BubbleTree, TreeMap, BarChart, ...) 
+* (Miro) choose a default chart type (BubbleTree, TreeMap, BarChart...) for every drill-down level of the visualization 
 * (Miro) have a simple tool (toggle button, drop-down menu, right-click menu...) for changing the default chart type at any drill-down level
 * (Miro) make TreeMap into a multilevel vis
 * (Miro) order/filter Dashboard vis list primarily by dataset name, then order by visualization name
