@@ -6,3 +6,4 @@
 * (Miro) order Dashboard vis list: ordered primarily by dataset name, then by visualization name OR filtered by the dataset name and ordered by visualization name.
 * (Miro) select subsets of items in a Treemap and zoom in. 
 * (Miro) narrower column 'time', wider columns 'from' and 'to' in the 'Search' tab
+* (Miro) bar charts similar in functionality and UI to those of the Many Eyes solution
