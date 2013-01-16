@@ -1,12 +1,17 @@
 _TODO: Will this live here or in the CMS?_
 
-OpenSpending is an open source project, even though the main site is operated as a platform of which there is only one instance. We appreciate patches both to the core site and to any of the various applications built on top of the core site.
+Welcome to the OpenSpending project! Like any open source project, we appreciate any type of contributions, so please join our discussions on the [developer mailing list](http://lists.okfn.org/mailman/listinfo/openspending-dev), ideally by introducing yourself with a short message. Also come and hang out in the #openspending room on FreeNode IRC.
+
+OpenSpending is operated as a platform of which there is only one instance that can be freely used by everyone. We're hoping for contributions both to the core site, but especially for applications built on top of the platform.
 
 **Note:** When you dive into OpenSpending, the mix of fiscal and technical nerdiness that many of our projects have may strike you as fairly impenetrable. Please don't get scared, our mailing lists are always available to answer your questions (and may have already - check the archives!). Almost nobody understands both the technical and political aspects of this, so we always need to work as a team :) 
 
-In any case, you should join the OpenSpending team on the [developer mailing list](http://lists.okfn.org/mailman/listinfo/openspending-dev) by introducing yourself with a short message. Also come and hang out in the #openspending room on FreeNode IRC.
+If you want to contribute to OS, there are a few distinct areas you can engage in. This page will not document the user-facing aspects, such as contributing budgetary or spending data or engaging in our blog and mailing lists, but focus on the more technical components.
 
-If you want to contribute to OS, there are three distinct areas you can engage in: 
+Tell a story
+------------
+
+OpenSpending is more than just a place where you can upload some data to generate a few pretty visualizations. 
 
 * Contributing to the **core software**, a Python-based data management system. This most likely means that you will work on our database or the API that builds on top of it. If you want to learn more about the core, check out [the system documentation](http://docs.openspending.org/en/latest/). To contribute, please make sure you: 
    * Install the core site, using the [installation instructions](http://docs.openspending.org/en/latest/install.html). Make sure the tests pass locally and that the site runs when executed from the command line via paster.
@@ -18,6 +23,5 @@ If you want to contribute to OS, there are three distinct areas you can engage i
 
 * Contribute to a **satellite site** or start your own. Satellite sites are web sites like [Where Does My Money Go?](http://wheredoesmymoneygo.org/) which use OpenSpending script code and the OpenSpending API, while running on a separate domain and with a separate site. We're using satellite sites to tell stories and visualize data that relates to a specific country in a way that the core platform could not. 
    * There are plenty of code bases to get started from, including [openspendingjs](https://github.com/openspending/openspendingjs), the [Where Does My Money Go? code](https://github.com/openspending/wheredoesmymoneygo.org) and the [Slovakia OpenSpending site](https://github.com/openspending/slovakia.openspending.org).
-
 
 
